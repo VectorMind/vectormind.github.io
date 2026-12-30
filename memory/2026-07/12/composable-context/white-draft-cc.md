@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Composable Context: Git Repositories as the Unit of Agentic Knowledge, Code, and Governance
 
 **Draft white paper — Request for Comments**

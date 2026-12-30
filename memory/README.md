@@ -1,10 +1,9 @@
-# Investigation Memory
+# Research records
 
-This folder contains committed episodic records of bounded investigations.
-Records preserve the question, sources, retrieval dates, method, observations,
-interpretation, uncertainty, and follow-ups. They are not automatically curated
-knowledge.
+Dated research, kept as it was written. The [README](../README.md) describes the current practice.
 
-Prefer a date-led path such as `memory/YYYY.MM/DD/<investigation-slug>/` when an
-investigation needs multiple artifacts. Keep large or restricted source payloads
-in `.cache/` and record stable source references here instead.
+| Date | Record |
+| --- | --- |
+| 2026-07-12 | [Composable context](2026-07/12/composable-context/readme.md): the idea, two draft papers, two reviews and the references |
+| 2026-07-13 | [Harborworks experiment](2026-07/13/harborworks-composition-experiment/README.md): merging nine test repositories into one surface |
+| 2026-07-19 | [OKF as a wrapper](2026-07/19/okf-wrapper/readme.md): what the Open Knowledge Format is good for |

@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Idea
 a composable context is a repository with a conventional folder structure, containing mainly gitignored `.cache` for fetched data and knowledge from external sources, and a src scratch pad for quick experimentations. Then a git persisted memory for episodic investigations worth sharing, a knowledge_base with curated content, and src folder with `./src/specification/` for spec driven development of scripts. scripts are managed with classical package managers uv, npm, ...
 

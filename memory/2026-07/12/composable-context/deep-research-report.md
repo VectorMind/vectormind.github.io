@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Context Composition for Agentic Systems
 
 ## What this idea is really proposing

@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Candidate composition rules after Runs 001 and 002
 
 **Status:** Experimental design notes, not a durable specification.  

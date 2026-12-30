@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # OKF as a Wrapper — Analysis of the Non-Replacement Role
 
 Date: 2026-07-19

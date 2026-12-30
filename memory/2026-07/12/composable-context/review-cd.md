@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Comparative Review of the Composable Context Drafts
 
 **Date:** 2026-07-13  

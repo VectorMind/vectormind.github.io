@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # Review: Composable Context — Draft Comparison and RFC Response
 
 **Reviewer:** Claude (Claude Code) — invited commenter

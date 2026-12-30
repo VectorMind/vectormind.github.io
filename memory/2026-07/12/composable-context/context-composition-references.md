@@ -1,3 +1,5 @@
+> **Record of July 2026.** Parts of this were replaced later. The [README](../../../../README.md) describes the current practice.
+
 # References from the Context Composition Deep Research Report
 
 Deduplicated reference list extracted from the citations used in the report. Total: **78 references**.

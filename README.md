@@ -1,46 +1,44 @@
-# VectorMind
+# Composable context
 
-VectorMind is a technical and scientific discussion space for artificial
-intelligence topics. Its content should be grounded in inspectable evidence,
-explicit sources, reproducible investigations, and curated reusable knowledge.
+How we let AI agents work across many repositories: each repository holds what an agent needs to know about it, and repositories point to each other. This page describes the practice as of **30 December 2026**.
 
-## Evidence maturation pipeline
+The idea started here in July 2026 as a proposal. Parts of it held and parts were replaced, see [what changed](#what-changed-since-july-2026).
 
-The repository uses an **evidence maturation pipeline**: material moves from
-exploration toward reuse only when its provenance, interpretation, and quality
-are made explicit.
+## Repositories point to each other
 
-```text
-.cache/                    local collection workspace; never committed
-  src/                     downloaded or captured source material
-  md/                      working notes and extracted text
-  data/                    raw and intermediate datasets
-  results/                 machine-generated intermediate results
-  reports/                 provisional generated reports
-memory/                    committed episodic investigation records
-knowledge_base/            committed curated, structured reusable knowledge
-src/                       local CLI, automation, and report-generation code
-  specification/           durable contracts that drive src behavior
-plans/                     dated work packets and status indexes
-```
+![Example of the NFC Whale. electro-context holds the specification, the plans and a manifest. The manifest points to the firmware, the app, the model, the CAD tool, the website and a Drive folder. Each has one owner.](diagrams/repositories.svg)
 
-Promotion is not a blind file move. Every boundary requires review:
+- **One project, one starting point.** A project's `project.yaml` names the repository and path of every part. Here is [the one of the NFC Whale](https://github.com/VectorMind/electro-context/blob/main/projects/nfc-reader/project.yaml).
+- **Tools serve any project.** [cad-context](https://github.com/VectorMind/cad-context) builds and checks 3D models. The models live outside it, each with its own manifest.
+- **One owner for each fact.** An agent reads other repositories for context. It changes one only under that repository's own rules.
+- **No central template.** Each clone is enough to work in. [Rules may differ](https://github.com/VectorMind/electro-context/blob/main/WORKFLOW.md#rules-across-repositories) when the repository says why.
 
-1. `.cache/` collects and transforms material without making it durable.
-2. `memory/` records a bounded investigation, including sources, method,
-   findings, uncertainty, and unresolved questions.
-3. `knowledge_base/` contains reviewed claims and structures intended for reuse.
-4. Published pages are generated from approved committed content, never
-   directly from `.cache/`.
+## Agents are not part of the repositories
 
-See [WORKFLOW.md](WORKFLOW.md) for the operating contract and
-[AGENTS.md](AGENTS.md) for assistant routing.
+![A chat, a terminal or a server starts any agent. The agent enters a repository through AGENTS.md. Sign-ins, models and schedules stay on the agent side. Rules, specifications, plans and commands stay in the repository.](diagrams/agents.svg)
 
-## Current status
+[Any computer and any agent can continue the work from a fresh clone](https://github.com/VectorMind/electro-context/blob/main/AGENTS.md#independent-of-machine-and-agent). What starts an agent, and which one, is decided outside. On our home server a separate runner starts Claude Code or Codex, and [the home services work without it](https://github.com/VectorMind/electro-context/blob/main/projects/home-automation/agents-architecture.md).
 
-The website was unpublished on 2026-12-30 and this repository is kept in reserve.
-It still hosts the VectorMind organization discussions and the July 2026 research
-in [`memory/`](memory/README.md). The Pages workflow no longer runs on a push.
+## What changed since July 2026
+
+| Topic | Proposal in July | Practice in December |
+| --- | --- | --- |
+| Combining repositories | A manifest imports others and merges them into one surface | Links. Each repository stays separate, and an agent follows them when needed |
+| Knowledge | `memory/`, then `knowledge_base/` | Dated plans, then specifications |
+| Reusable abilities | Skills bundled in the repository | Documented commands. The shared skills repository is [retired](https://github.com/VectorMind/.agents) |
+| Human review | Before every commit of lasting knowledge | When a plan is agreed. A finished plan with passing checks is committed by the agent |
+| Agent and repository | Independent of the agent | Kept, and now a written rule |
+| Temporary files | `.cache/`, never committed | Kept |
+| Original sources | Stay where they are, and are linked | Kept |
+
+## Where to look
+
+| You want | Go to |
+| --- | --- |
+| The current rules and a real project | [electro-context](https://github.com/VectorMind/electro-context) |
+| A tool built this way | [cad-context](https://github.com/VectorMind/cad-context) |
+| To comment or ask | [Discussions](https://github.com/orgs/VectorMind/discussions) |
+| The July research, kept as a record | [memory/](memory/README.md) |
 
 ## License
 
