@@ -38,11 +38,9 @@ See [WORKFLOW.md](WORKFLOW.md) for the operating contract and
 
 ## Current status
 
-The repository workflow and content boundaries are scaffolded. The Pages
-workflow is configured so a push to `main` renders the committed Markdown workspace with the reusable
-`MicroWebStacks/astro-huge-doc` Action and deploys the resulting static
-artifact to GitHub Pages. Deployment validation is tracked in
-[`plans/open.md`](plans/open.md).
+The website was unpublished on 2026-12-30 and this repository is kept in reserve.
+It still hosts the VectorMind organization discussions and the July 2026 research
+in [`memory/`](memory/README.md). The Pages workflow no longer runs on a push.
 
 ## License
 

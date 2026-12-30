@@ -1,8 +1,7 @@
 name: Deploy site
 
+# The website was unpublished on 2026-12-30. Manual start only, so that a push does not publish it again.
 on:
-  push:
-    branches: [main]
   workflow_dispatch: {}
 
 permissions:
